@@ -1,0 +1,14 @@
+[package]
+name = "toddy-symphonia-decoder"
+version = "1.0.0"
+authors = ["toddynnn"]
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+napi = { version = "3.6.1", features = ["napi8", "async"] }
+napi-derive = "3.4.0"
+symphonia = { version = "0.5.5", features = ["all"] }
+rubato="0.16.2"

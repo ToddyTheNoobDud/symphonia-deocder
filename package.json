@@ -1,0 +1,59 @@
+{
+  "name": "@toddynnn/symphonia-decoder",
+  "version": "1.0.3",
+  "description": "NAPI wrapper for Symphonia audio decoder, made exclusive for Nodelink, but can be used elsewhere.",
+  "main": "index.js",
+  "napi": {
+    "binaryName": "toddy-decoder",
+    "targets": [
+      "x86_64-apple-darwin",
+      "aarch64-apple-darwin",
+      "x86_64-pc-windows-msvc",
+      "i686-pc-windows-msvc",
+      "aarch64-pc-windows-msvc",
+      "x86_64-unknown-linux-gnu",
+      "x86_64-unknown-linux-musl",
+      "aarch64-unknown-linux-gnu",
+      "aarch64-unknown-linux-musl",
+      "armv7-unknown-linux-gnueabihf",
+      "aarch64-linux-android",
+      "armv7-linux-androideabi",
+      "riscv64gc-unknown-linux-gnu"
+    ],    "toolchain": "napi"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "artifacts": "napi artifacts",
+    "build": "napi build --platform --release",
+    "prepublishOnly": "napi prepublish -t npm --no-gh-release"
+  },
+  "devDependencies": {
+    "@napi-rs/cli": "^3.5.0"
+  },
+  "optionalDependencies": {
+    "@toddynnn/symphonia-decoder-darwin-x64": "1.0.0",
+    "@toddynnn/symphonia-decoder-darwin-arm64": "1.0.0",
+    "@toddynnn/symphonia-decoder-win32-x64-msvc": "1.0.0",
+    "@toddynnn/symphonia-decoder-win32-ia32-msvc": "1.0.0",
+    "@toddynnn/symphonia-decoder-win32-arm64-msvc": "1.0.0",
+    "@toddynnn/symphonia-decoder-linux-x64-gnu": "1.0.0",
+    "@toddynnn/symphonia-decoder-linux-x64-musl": "1.0.0",
+    "@toddynnn/symphonia-decoder-linux-arm64-gnu": "1.0.0",
+    "@toddynnn/symphonia-decoder-linux-arm64-musl": "1.0.0",
+    "@toddynnn/symphonia-decoder-linux-arm-gnueabihf": "1.0.0",
+    "@toddynnn/symphonia-decoder-android-arm64": "1.0.0",
+    "@toddynnn/symphonia-decoder-android-arm-eabi": "1.0.0",
+    "@toddynnn/symphonia-decoder-linux-riscv64-gnu": "1.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "license": "MIT"
+}
